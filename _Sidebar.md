@@ -10,6 +10,12 @@
 
 - [User](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User)
   - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#services)
+    - [Registration](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#registration)
+    - [Login](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#login)
+    - [Edit Personal Information](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#edit-personal-information)
+    - [Get Personal Information](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#get-personal-information)
+    - [Change Password](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#change-password)
+    - [Delete Account](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#delete-account)
 - [Profile](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Profile)
 - [Role](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Role)
 - [Financial Profile](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Financial-Profile)
