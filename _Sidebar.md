@@ -11,9 +11,7 @@
 - [User](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User)
   - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/User#services)
 - [Profile](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Profile)
-  - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Profile#services)
 - [Role](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Role)
-  - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Role#services)
 - [Financial Profile](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Financial-Profile)
   - [Services](https://github.com/Peralta-CashFlow/CashFlow-API-Auth/wiki/Financial-Profile#services)
 
