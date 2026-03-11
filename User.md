@@ -94,17 +94,21 @@ flowchart
 
 ## Login
 
-To log in a user, you need to provide the following information as request parameters:
+To log in a user, you need to provide the following information as request body:
 
-- **email**: The email address of the user.
-- **password**: The password for the user account.
+```json
+{
+  "email": "vinicius-peralta@dev.com",
+  "password": "Password123!"
+}
+```
 
 After this the system will check if the email and password are correct and return user information response which contains
 a JWT token if they are. The token will be used to authenticate the user in all future requests.
 
 ### Endpoint
 
-`[GET] /api/auth/user/login`
+`[POST] /api/auth/user/login`
 
 ### Flowchart
 
